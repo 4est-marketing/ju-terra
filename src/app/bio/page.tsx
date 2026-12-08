@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 };
 
 const BANNER_PERMITA_SE = "/bio/permita-se-yoga-facial.webp";
-const PERMITA_SE_URL = "https://wa.4est.com.br/z826e6";
+const PERMITA_SE_URL = "https://pay.hotmart.com/B107666307U?off=twbtrdl8&bid=1795352447794";
 const COMBO_URL =
   "https://siteterratigre.kpages.online/yoga-facial-com-ju-terra-d789daae-b95d-4409-a598-d42bd27c4906";
 const BIO_URL = "www.juterra.com.br/bio";
