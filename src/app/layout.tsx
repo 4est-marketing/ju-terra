@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import { Cormorant_Garamond, Jost } from "next/font/google";
 import "./globals.css";
 
@@ -24,7 +25,16 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="pt-BR" className={`${cormorant.variable} ${jost.variable} h-full antialiased`}>
-      <body className="min-h-full flex flex-col bg-marfim text-cacau">{children}</body>
+      <body className="min-h-full flex flex-col bg-marfim text-cacau">
+        {children}
+        {/* Rastreamento 4est (WhatsApp e formulários) — vale para todas as páginas */}
+        <Script
+          src="https://wa.4est.com.br/t.js"
+          data-project="0d5f5b70-c448-4856-b37a-ea6cb1aba698"
+          data-forms="1"
+          strategy="afterInteractive"
+        />
+      </body>
     </html>
   );
 }
