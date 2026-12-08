@@ -8,8 +8,8 @@ export const metadata: Metadata = {
     "Yoga Facial com Ju Terra: Permita-se, cursos, grupo gratuito no WhatsApp, livro Desperte seu Poder de Cura e aulas gratuitas no YouTube.",
 };
 
-const BANNER_PERMITA_SE = "/bio/permita-se-black-week.webp";
-const PERMITA_SE_URL = "https://wa.4est.com.br/z826e6";
+const BANNER_PERMITA_SE = "/bio/permita-se-yoga-facial.webp";
+const PERMITA_SE_URL = "https://pay.hotmart.com/B107666307U?off=twbtrdl8&bid=1795352447794";
 const COMBO_URL =
   "https://siteterratigre.kpages.online/yoga-facial-com-ju-terra-d789daae-b95d-4409-a598-d42bd27c4906";
 const BIO_URL = "www.juterra.com.br/bio";
@@ -131,6 +131,28 @@ export default function BioPage() {
           <section key={s.titulo} className="mt-9">
             <h2 className="mb-4 text-center text-[14px] font-medium uppercase tracking-[0.18em] text-champagne sm:text-[15px]">{s.titulo}</h2>
             <ul className="space-y-3">
+              {s.banner && (
+                <li className="pb-2">
+                  {/* BANNER PERMITA-SE */}
+                  <a
+                    href={PERMITA_SE_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Programa Permita-se, Yoga Facial com Ju Terra: saiba mais"
+                    className="block overflow-hidden rounded-[28px] border border-champagne/40 shadow-[0_24px_60px_-24px_rgba(0,0,0,.7)] transition hover:-translate-y-0.5"
+                  >
+                    <Image
+                      src={BANNER_PERMITA_SE}
+                      alt="Programa Permita-se, Yoga Facial: rejuvenesça com as próprias mãos. Práticas semanais online ao vivo com Ju Terra."
+                      width={960}
+                      height={540}
+                      sizes="(min-width: 480px) 448px, 92vw"
+                      className="block h-auto w-full"
+                      priority
+                    />
+                  </a>
+                </li>
+              )}
               {s.itens.map((i) => (
                 <li key={i.href}>
                   <a
@@ -149,27 +171,6 @@ export default function BioPage() {
                   </a>
                 </li>
               ))}
-              {s.banner && (
-                <li className="pt-2">
-                  {/* BANNER PERMITA-SE (BLACK WEEK) */}
-                  <a
-                    href={PERMITA_SE_URL}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Programa Permita-se, oferta Black Week: desbloqueie a oferta de lançamento"
-                    className="block overflow-hidden rounded-[28px] border border-champagne/40 shadow-[0_24px_60px_-24px_rgba(0,0,0,.7)] transition hover:-translate-y-0.5"
-                  >
-                    <Image
-                      src={BANNER_PERMITA_SE}
-                      alt="Black Week, Programa Permita-se: de R$ 96,30 por R$ 69,30 por mês nos 3 primeiros meses; já é aluna, R$ 59,30 por mês. Prática ao vivo semanal com a Ju, aulas gravadas e Combo Yoga Facial incluso."
-                      width={680}
-                      height={850}
-                      sizes="(min-width: 480px) 448px, 92vw"
-                      className="block h-auto w-full"
-                    />
-                  </a>
-                </li>
-              )}
             </ul>
           </section>
         ))}
