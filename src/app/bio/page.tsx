@@ -133,7 +133,7 @@ export default function BioPage() {
             <ul className="space-y-3">
               {s.banner && (
                 <li className="pb-2">
-                  {/* BANNER PERMITA-SE */}
+                  {/* BANNER PERMITA-SE (leva ao checkout trimestral da Hotmart) */}
                   <a
                     href={PERMITA_SE_URL}
                     target="_blank"
