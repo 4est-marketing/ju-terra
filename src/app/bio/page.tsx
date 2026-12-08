@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     "Yoga Facial com Ju Terra: Permita-se, cursos, grupo gratuito no WhatsApp, livro Desperte seu Poder de Cura e aulas gratuitas no YouTube.",
 };
 
-const BANNER_PERMITA_SE = "/bio/permita-se-black-week.webp";
+const BANNER_PERMITA_SE = "/bio/permita-se-yoga-facial.webp";
 const PERMITA_SE_URL = "https://wa.4est.com.br/z826e6";
 const COMBO_URL =
   "https://siteterratigre.kpages.online/yoga-facial-com-ju-terra-d789daae-b95d-4409-a598-d42bd27c4906";
@@ -151,19 +151,19 @@ export default function BioPage() {
               ))}
               {s.banner && (
                 <li className="pt-2">
-                  {/* BANNER PERMITA-SE (BLACK WEEK) */}
+                  {/* BANNER PERMITA-SE */}
                   <a
                     href={PERMITA_SE_URL}
                     target="_blank"
                     rel="noopener noreferrer"
-                    aria-label="Programa Permita-se, oferta Black Week: desbloqueie a oferta de lançamento"
+                    aria-label="Programa Permita-se, Yoga Facial com Ju Terra: saiba mais"
                     className="block overflow-hidden rounded-[28px] border border-champagne/40 shadow-[0_24px_60px_-24px_rgba(0,0,0,.7)] transition hover:-translate-y-0.5"
                   >
                     <Image
                       src={BANNER_PERMITA_SE}
-                      alt="Black Week, Programa Permita-se: de R$ 96,30 por R$ 69,30 por mês nos 3 primeiros meses; já é aluna, R$ 59,30 por mês. Prática ao vivo semanal com a Ju, aulas gravadas e Combo Yoga Facial incluso."
-                      width={680}
-                      height={850}
+                      alt="Programa Permita-se, Yoga Facial: rejuvenesça com as próprias mãos. Práticas semanais online ao vivo com Ju Terra."
+                      width={960}
+                      height={540}
                       sizes="(min-width: 480px) 448px, 92vw"
                       className="block h-auto w-full"
                     />
