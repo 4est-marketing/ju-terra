@@ -16,8 +16,8 @@ const LIVRO_URL = "";
 const DEPOIMENTOS: { nome: string; cidade: string; texto: string; foto: string }[] = [];
 const MOSTRAR_PENDENCIAS = process.env.VERCEL_ENV !== "production";
 
-// Black Friday do plano trimestral do Permita-se: até 04/12/2026 23h59 (Brasília).
-const BLACK_FRIDAY_FIM = new Date("2026-12-05T00:00:00-03:00");
+// Oferta de fim de ano do plano trimestral do Permita-se: até 31/12/2026 23h59 (Brasília).
+const BLACK_FRIDAY_FIM = new Date("2027-01-01T00:00:00-03:00");
 export const revalidate = 600;
 
 function Pendente({ children, dark }: { children: React.ReactNode; dark?: boolean }) {
@@ -322,7 +322,7 @@ export default function HomePage() {
               </p>
               {blackFriday && (
                 <p className="mt-1 text-[12.5px] uppercase tracking-[0.12em] text-dourado">
-                  Black Friday: de R$ 245,00 por R$ 177,90 no trimestral · até 04/12
+                  Oferta de fim de ano: de R$ 245,00 por R$ 177,90 no trimestral · até 31/12
                 </p>
               )}
               <p className="mt-3 text-[13.5px] leading-[1.6] text-marfim/75">
