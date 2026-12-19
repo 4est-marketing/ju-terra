@@ -8,8 +8,8 @@ export const metadata: Metadata = {
     "Yoga Facial com Ju Terra: Permita-se, cursos, grupo gratuito no WhatsApp, livro Desperte seu Poder de Cura e aulas gratuitas no YouTube.",
 };
 
-const BANNER_PERMITA_SE = "/bio/permita-se-yoga-facial.webp";
-const PERMITA_SE_URL = "https://pay.hotmart.com/B107666307U?off=twbtrdl8&bid=1795352447794";
+const BANNER_PERMITA_SE = "/bio/yoga-facial-bruxismo.webp";
+const PERMITA_SE_URL = "https://pay.hotmart.com/R109055449W?bid=1797635694938";
 const COMBO_URL =
   "https://siteterratigre.kpages.online/yoga-facial-com-ju-terra-d789daae-b95d-4409-a598-d42bd27c4906";
 const BIO_URL = "www.juterra.com.br/bio";
@@ -21,6 +21,7 @@ const SECOES: { titulo: string; itens: Item[]; banner?: boolean }[] = [
     titulo: "Yoga Facial",
     banner: true,
     itens: [
+      { titulo: "Yoga Facial para se livrar do bruxismo", detalhe: "Curso na Hotmart", href: "https://pay.hotmart.com/R109055449W?bid=1797635694938" },
       { titulo: "Combo Yoga Facial com Ju Terra", detalhe: "3 programas por R$ 58,60", href: COMBO_URL },
       { titulo: "Todos os cursos de Yoga Facial", detalhe: "Área de membros na Hotmart", href: "https://hotmart.com/pt-br/club/terra-tigre-yoga" },
       { titulo: "Grupo gratuito no WhatsApp", detalhe: "Comunidade aberta, entre quando quiser", href: "https://chat.whatsapp.com/LCOcu9CIKZ5HLznPYseV50" },
@@ -133,17 +134,17 @@ export default function BioPage() {
             <ul className="space-y-3">
               {s.banner && (
                 <li className="pb-2">
-                  {/* BANNER PERMITA-SE (leva ao checkout trimestral da Hotmart) */}
+                  {/* BANNER YOGA FACIAL PARA SE LIVRAR DO BRUXISMO */}
                   <a
                     href={PERMITA_SE_URL}
                     target="_blank"
                     rel="noopener noreferrer"
-                    aria-label="Programa Permita-se, Yoga Facial com Ju Terra: saiba mais"
+                    aria-label="Yoga Facial para se livrar do bruxismo, aulas com Ju Terra: saiba mais"
                     className="block overflow-hidden rounded-[28px] border border-champagne/40 shadow-[0_24px_60px_-24px_rgba(0,0,0,.7)] transition hover:-translate-y-0.5"
                   >
                     <Image
                       src={BANNER_PERMITA_SE}
-                      alt="Programa Permita-se, Yoga Facial: rejuvenesça com as próprias mãos. Práticas semanais online ao vivo com Ju Terra."
+                      alt="Yoga Facial para se livrar do bruxismo, aulas com Ju Terra: alívio para a mandíbula, descanso para o rosto."
                       width={960}
                       height={540}
                       sizes="(min-width: 480px) 448px, 92vw"
