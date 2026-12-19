@@ -27,6 +27,14 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html lang="pt-BR" className={`${cormorant.variable} ${jost.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col bg-marfim text-cacau">
         {children}
+        {/* Google Tag Manager (GTM-M5T47GKJ) — vale para todas as páginas */}
+        <Script id="gtm-init" strategy="afterInteractive">
+          {`window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});`}
+        </Script>
+        <Script src="https://www.googletagmanager.com/gtm.js?id=GTM-M5T47GKJ" strategy="afterInteractive" />
         {/* Rastreamento 4est (WhatsApp e formulários) — vale para todas as páginas */}
         <Script
           src="https://wa.4est.com.br/t.js"
