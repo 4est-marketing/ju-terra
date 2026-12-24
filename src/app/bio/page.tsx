@@ -22,7 +22,6 @@ const SECOES: { titulo: string; itens: Item[]; banner?: boolean }[] = [
     banner: true,
     itens: [
       { titulo: "Yoga Facial para se livrar do bruxismo", detalhe: "Curso na Hotmart", href: "https://pay.hotmart.com/R109055449W?bid=1797635694938" },
-      { titulo: "Programa Permita-se", detalhe: "Yoga Facial ao vivo toda semana com a Ju", href: "https://www.juterra.com.br/permita-se" },
       { titulo: "Combo Yoga Facial com Ju Terra", detalhe: "3 programas por R$ 58,60", href: COMBO_URL },
       { titulo: "Todos os cursos de Yoga Facial", detalhe: "Área de membros na Hotmart", href: "https://hotmart.com/pt-br/club/terra-tigre-yoga" },
       { titulo: "Grupo gratuito no WhatsApp", detalhe: "Comunidade aberta, entre quando quiser", href: "https://chat.whatsapp.com/LCOcu9CIKZ5HLznPYseV50" },
